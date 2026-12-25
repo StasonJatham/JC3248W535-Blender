@@ -19,10 +19,8 @@ Die weiße Wandplatte wird mit zwei Schrauben befestigt. Der weiße Träger rast
 | Beide Teile auf einer Platte drucken | [P2S-Projekt mit weißem PETG](P2S/Wandhalter-V3.2.3mf) |
 | Nur den neuen Träger drucken | [3MF](Traeger/Traeger_p2s_petg.3mf) · [STL](Traeger.stl) · [STEP](Traeger.step) |
 | Nur die Wandplatte drucken | [3MF](Wandplatte/Wandplatte_p2s_petg.3mf) · [STL](Wandplatte.stl) · [STEP](Wandplatte.step) |
-| Die Verriegelung zwischen Wand und Träger ausprobieren | [Feder](Probe/Feder/Feder_p2s_petg.3mf) · [Raste](Probe/Raste/Raste_p2s_petg.3mf) · [STL und STEP](Probe/) |
 | Die Baugruppe bearbeiten | [Blender](Halter.blend) · [STEP in Einbaulage](Montage.step) · [FreeCAD-Skript](Halter.py) |
 
-Die beiden Probestücke sind optional. Sie testen die Wandverriegelung. Für die seitliche Displaysicherung brauchst du den ganzen Träger.
 
 ## Drucken
 

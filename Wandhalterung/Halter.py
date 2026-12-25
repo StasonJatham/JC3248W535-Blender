@@ -1,6 +1,5 @@
 """FreeCAD. construction x right viewed from rear, exports mirrored to front, y up, z from wall to front, mm."""
 import FreeCAD as A, Part as P, MeshPart
-from pathlib import Path
 import math
 V=A.Vector
 w,h,t=94.5,62,12
@@ -173,7 +172,3 @@ export('Traeger',b,True)
 assembly=P.makeCompound([a,b,d])
 assembly.rotate(V(),V(0,0,1),180)
 assembly.exportStep('Montage.step')
-# Optional print of one complete pair of catches. Use the same bed faces as the full parts.
-Path('Probe').mkdir(exist_ok=True)
-export('Probe/Feder',a.common(rect(-20,29,60,15,-1,12)))
-export('Probe/Raste',b.common(rect(-20,32,52,7,-1,40)),True)
