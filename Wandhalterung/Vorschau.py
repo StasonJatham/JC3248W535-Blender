@@ -130,10 +130,10 @@ b.context.view_layer.update()
 s.cycles.samples=24
 view('Montiert',(-94,65,194),(0,0,17),164)
 s.cycles.samples=10
-view('Profil',(180,295,75),(0,0,14),144)
+view('Profil',(0,295,38),(-1,0,14),145)
 c.hide_render=True
 for o in disp:o.hide_render=True
-view('Platte',(15,28,185),(20,0,8),122)
+view('Platte',(4,12,200),(14,0,8),120)
 env.hide_render=True
 s.render.film_transparent=True
 c.hide_render=False

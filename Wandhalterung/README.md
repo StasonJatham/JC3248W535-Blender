@@ -1,10 +1,14 @@
-# Wandhalterung V3.1 · JC3248W535
+# Wandhalterung V3.2 · JC3248W535
 
 Die weiße Wandplatte wird mit zwei Schrauben befestigt. Der weiße Träger rastet oben und unten ein. Eine feste Leiste und eine seitliche Feder halten das Display auch beim Abnehmen im Träger. Das USB-C-Kabel läuft durch die Wand hinter dem Anschluss. Die Türzarge liegt von vorne gesehen links, die USB-C-Buchse rechts.
 
-**[Bambu Studio · 3MF](https://github.com/StasonJatham/JC3248W535-Blender/releases/download/v3.1.0/Wandhalter-V3.1.3mf)** · [Komplettpaket als ZIP](https://github.com/StasonJatham/JC3248W535-Blender/releases/download/v3.1.0/Wandhalterung-V3.1.zip) · [Montageanleitung](Montage.md) · [A4-Schablone](Schablone.pdf) · [V3 in Schwarz und Weiß](https://github.com/StasonJatham/JC3248W535-Blender/releases/tag/v3.0.0)
+**[Bambu Studio · 3MF](https://github.com/StasonJatham/JC3248W535-Blender/releases/download/v3.2.0/Wandhalter-V3.2.3mf)** · [Komplettpaket als ZIP](https://github.com/StasonJatham/JC3248W535-Blender/releases/download/v3.2.0/Wandhalterung-V3.2.zip) · [Montageanleitung](Montage.md) · [A4-Schablone](Schablone.pdf) · [V3 in Schwarz und Weiß](https://github.com/StasonJatham/JC3248W535-Blender/releases/tag/v3.0.0)
 
-![Weißer Displayträger an der Wand mit Aussparung für die vorstehende Türzarge](Montiert.png)
+**Ohne Abmessen anzeichnen.** Die 55 mm lange linke Kante der Wandplatte direkt an die Zarge legen. Platte in der Höhe am Kabelloch ausrichten, beide Schraubenlöcher mit Bleistift markieren und die Platte abnehmen. Die Zarge gibt die Ausrichtung vor.
+
+| Anschlag direkt am Holz, 0 mm Abstand | Montierter Träger |
+|---|---|
+| ![Anschlag links](Platte.png) | ![Träger an der Zarge](Montiert.png) |
 
 > **Stand des Entwurfs** — Geometrie und Slicing sind digital geprüft. Ein Testdruck und die Passprobe am echten Display stehen aus. Prüfe vor dem Bohren die Position von Zarge, Kabel und Befestigungspunkten.
 
@@ -12,7 +16,7 @@ Die weiße Wandplatte wird mit zwei Schrauben befestigt. Der weiße Träger rast
 
 | Vorhaben | Dateien |
 |---|---|
-| Beide Teile auf einer Platte drucken | [P2S-Projekt mit weißem PETG](P2S/Wandhalter-V3.1.3mf) |
+| Beide Teile auf einer Platte drucken | [P2S-Projekt mit weißem PETG](P2S/Wandhalter-V3.2.3mf) |
 | Nur den neuen Träger drucken | [3MF](Traeger/Traeger_p2s_petg.3mf) · [STL](Traeger.stl) · [STEP](Traeger.step) |
 | Nur die Wandplatte drucken | [3MF](Wandplatte/Wandplatte_p2s_petg.3mf) · [STL](Wandplatte.stl) · [STEP](Wandplatte.step) |
 | Die Verriegelung zwischen Wand und Träger ausprobieren | [Feder](Probe/Feder/Feder_p2s_petg.3mf) · [Raste](Probe/Raste/Raste_p2s_petg.3mf) · [STL und STEP](Probe/) |
@@ -31,7 +35,7 @@ Die beiden Probestücke sind optional. Sie testen die Wandverriegelung. Für die
 | Reihenfolge | Beide Teile gemeinsam, Schicht für Schicht |
 | Material | Eine Rolle Weiß, kein Wechsel |
 | Stützen | Keine automatischen Stützen, kein Brim. Zwei eingebaute Hilfsstege nach dem Druck entfernen. |
-| Schätzung | 1 h 20 min 50 s · 34,13 g |
+| Schätzung | 1 h 26 min 36 s · 38,60 g |
 
 ![Beide Teile auf der gemeinsamen Druckplatte](P2S/Druckplatte.png)
 
@@ -41,7 +45,7 @@ Die beiden Probestücke sind optional. Sie testen die Wandverriegelung. Für die
 
 ![Schritte zur Montage von der Rückseite, mit den beiden zu entfernenden Hilfsstegen in Orange](Anleitung.png)
 
-Die [Montageanleitung](Montage.md) beschreibt den Einsatz der Schablone, die Wandbefestigung und das Entriegeln. Die Aussparung ist 22 mm tief und für eine 20 mm vorstehende Zarge ausgelegt. Zwischen Displayrückseite und Wand bleiben 25 mm.
+Die [Montageanleitung](Montage.md) beschreibt den Einsatz der Schablone, die Wandbefestigung und das Entriegeln. Bei einer 20 mm vorstehenden Zarge hat die abnehmbare Hülle 0,5 mm Spiel zur Zarge. Zwischen Displayrückseite und Wand bleiben 25 mm.
 
 | Wandplatte mit Kabelweg | Baugruppe | Innenansicht |
 |---|---|---|

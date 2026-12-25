@@ -10,11 +10,12 @@ back=glass-t
 pitch=30
 hole, head, seat = 4.2, 8.6, 2.2  # flache Kopfauflage, ab Wand
 usb_x,usb_y=34.45,4.8
-# Abstand zwischen Kabelmitte und Zargenkante (konservativer unterer Wert aus dem Foto)
-distance=43
+# Nominal cable centre from left trim, based on the ruler photo.
+distance=47.5
 trim=20
 edge=usb_x-distance
-step_x=edge+2.5
+step_x=-6.05  # retain the V3.1 mounting pattern
+relief=.5
 post_x=step_x+5.9
 axis=(post_x+18.5)/2
 button=22
@@ -39,7 +40,17 @@ def check(a,b,d):
     for o in (a,b):
         assert o.common(rect(usb_x,usb_y,16,21,-1,back)).Volume<.001
     trim_box=rect(edge-40,0,80,100,-1,trim)
-    assert min(o.distToShape(trim_box)[0] for o in (a,b,d))>1.99
+    assert a.common(trim_box).Volume<.001 and a.distToShape(trim_box)[0]<1e-5
+    assert abs(b.distToShape(trim_box)[0]-relief)<1e-5
+    assert d.distToShape(trim_box)[0]>4.99
+    for y in (-26,0,26):
+        for z in (2.1,14.9):
+            assert a.isInside(V(edge+.001,y,z),1e-6,False)
+    for y in (-15,15):
+        assert a.common(P.makeCylinder(4,30,V(axis,y,2.21))).Volume<.001
+    for distance_mm in (43,47.5,48):
+        assert a.common(P.makeCylinder(4.5,6,V(edge+distance_mm,usb_y,-1))).Volume<.001
+    print("contact",a.distToShape(trim_box)[0],"carrier gap",b.distToShape(trim_box)[0],"screw datum",axis-edge)
     assert abs(back-25)<.001
     print(b.BoundBox,b.optimalBoundingBox())
     assert abs(b.optimalBoundingBox().XLength-99.3)<.001
@@ -57,6 +68,11 @@ def symmetric(s):
     return [s,s.mirror(V(),V(0,1,0))]
 def makewall():
     a=rect((step_x+47.2)/2,0,47.2-step_x,62,0,3.2,3.8)
+    # Flat 55 mm datum against trim. Bottom chamfer clears the wall joint.
+    stop=yz(-27.5,27.5,[(edge+2,0),(step_x+1,0),(step_x+1,3.2),
+        (edge+3,3.2),(edge+3,15),(edge,15),(edge,2)])
+    stop.rotate(V(),V(0,0,1),-90)
+    a=a.fuse(stop)
     for y in [-pitch/2,pitch/2]:
         a=a.cut(P.makeCylinder(hole/2,5,V(axis,y,-1))).cut(P.makeCylinder(head/2,2,V(axis,y,seat)))
     for tool in symmetric(rect(21,31,43,13,-1,10,1.8)):
@@ -86,7 +102,7 @@ def carrier():
     b=b.cut(rect(0,0,W,H,-1,glass,4.4)).cut(rect(0,0,89,56,glass-.1,depth+1,3))
     for tool in symmetric(rect(button,33,13.4,9,-1,9)):
         b=b.cut(tool)
-    b=b.cut(rect(step_x-50,0,100,100,-1,trim+2))
+    b=b.cut(rect(edge+relief-50,0,100,100,-1,trim+relief))
     # release catches, mirrored top and bottom
     for part in symmetric(yz(30,41,[(31.6,2),(31.4,2),(30.15,3.4),(30.15,4.85),(30.7,4.85),(31.4,5.55),(31.6,5.55)])):
         b=b.fuse(part)
@@ -112,8 +128,8 @@ def carrier():
     for y in (-8,8):
         b=b.fuse(rect(-48.45,y,1.5,.5,32.3,35.2))
     b=b.removeSplitter()
-    edge=[e for e in b.Edges if abs(e.CenterOfMass.z-depth)<.001]
-    return b.makeFillet(.65,edge)
+    rim=[e for e in b.Edges if abs(e.CenterOfMass.z-depth)<.001]
+    return b.makeFillet(.65,rim)
 a=makewall()
 b=carrier()
 d=P.read('Display.step')

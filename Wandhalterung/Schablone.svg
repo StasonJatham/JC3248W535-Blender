@@ -2,7 +2,7 @@
 <rect width="210" height="297" fill="white"/>
 <g font-family="Helvetica, sans-serif" fill="#152839">
 <text x="17" y="21" font-size="4" fill="#147477" font-weight="bold">JC3248W535   /   WANDHALTER     •     A4     /     1:1</text>
-<text x="17" y="34" font-size="8" font-weight="bold">Schablone für die Türzarge</text>
+<text x="17" y="34" font-size="8" font-weight="bold">V3.2 · Optionale Papierschablone</text>
 <g font-size="3.9">
 <text x="17" y="44">Mit 100 % drucken. „An Seite anpassen“ ausschalten.</text>
 <text x="17" y="51">Zarge links. Bedruckte Seite zum Raum, Schrift aufrecht. Nicht drehen.</text>
@@ -11,7 +11,8 @@
 <rect x="-49.65" y="-33.4" width="99.3" height="66.8" rx="6.4" stroke="#1b2631" stroke-dasharray="2 1"/>
 <rect x="-47.2" y="-31" width="53.25" height="62" rx="3.8" stroke="#187579"/>
 <rect x="-43.95" y="-17.3" width="19" height="25" rx="3" stroke="#187579"/>
-<path d="M6.05 -39V39" stroke="#b53f18" stroke-dasharray="1 .6"/>
+<path d="M6.05 -27.5H13.05V27.5H6.05" stroke="#187579"/>
+<path d="M13.05 -39V39" stroke="#b53f18" stroke-dasharray="1 .6"/>
 <g transform="translate(-34.45 -4.8)" stroke="#187579">
 <circle r="4.5"/><path d="M-7 0H7M0 -7V7"/></g>
 <g stroke="#111">
@@ -23,21 +24,21 @@
 <text transform="rotate(180 -9.175 -24)" x="-9.175" y="-24">2</text><text transform="rotate(180 -9.175 25)" x="-9.175" y="25">1</text>
 <text transform="translate(1 0)rotate(90)">30 mm</text>
 <text transform="rotate(180 28 -6)" x="28" y="-6" fill="#b53f18">Platz für die Zarge</text>
-<text transform="rotate(180 28 1)" x="28" y="1">22 mm tief</text>
+<text transform="rotate(180 28 1)" x="28" y="1">20,5 mm tief</text>
 <text transform="rotate(180 28 10)" x="28" y="10">Vor dem Anhalten</text>
 <text transform="rotate(180 28 15)" x="28" y="15">hier wegschneiden</text>
 </g>
-<path d="M28 20H7l3 -1.5M7 20l3 1.5" stroke="#b53f18"/>
+<path d="M28 20H14l3 -1.5M14 20l3 1.5" stroke="#b53f18"/>
 </g>
 <text x="17" y="161" font-size="4" fill="#b53f18">Schnittlinie in Orange   /   Wandplatte in Petrol   /   Gehäuse gestrichelt</text>
 <text x="17" y="178" font-size="5" font-weight="bold">So passt du die Schablone an</text>
 <g font-size="3.9">
 <text x="17" y="188">1. Kontrollstrecke unten prüfen. Die beiden Endmarken müssen 50 mm auseinanderliegen.</text>
 <text x="17" y="197">2. An der orangefarbenen Linie das Blatt durchtrennen und den kleinen Kabelkreis öffnen.</text>
-<text x="17" y="206">3. Kreis über das vorhandene Loch legen. Papier flach auf die Wand und waagerecht halten.</text>
-<text x="17" y="215">4. Die Schnittkante muss vor der Zarge enden. Sie darf etwas Abstand zur Zarge haben.</text>
+<text x="17" y="206">3. Papier flach an die Wand legen. Die Zarge gibt die Ausrichtung vor.</text>
+<text x="17" y="215">4. Schnittkante direkt an die linke Zarge legen. Das Kabelloch muss im Fenster bleiben.</text>
 <text x="17" y="224">5. Die beiden Kreuze 1 und 2 sind die Schraubenmitten. Vor dem Bohren Leitungen prüfen.</text>
-<text x="17" y="239">Die Öffnung im Kunststoff ist 19 × 25 mm groß. Der Kreis markiert nur das vorhandene Loch.</text>
+<text x="17" y="239">Die Öffnung im Kunststoff ist 19 × 25 mm groß. Der Kreis zeigt die Sollposition des Kabels.</text>
 <text x="17" y="246">Wenn das Papier auf der Zarge aufliegt oder die Kreuze zu nah an Leitungen sind, nicht bohren.</text>
 </g>
 <path d="M17 267H67M17 264v6M67 264v6" stroke="#152839" stroke-width=".4"/>
