@@ -1,42 +1,118 @@
 {
-  "slicer": "Bambu Studio 02.09.02.65",
-  "printer": "P2S 0.4 mm",
-  "stage": "reviewed, no physical print",
-  "clearance_mm": 82.6,
-  "total_time": "1:37:33",
-  "plates": 1,
-  "sha256": {
-    "Wandhalter-V3.3mf": "9421f51c101686208321638510f8a8e0fcbe4a0e6931771379e2ef817c64ff2b",
-    "sliced/plate_1.gcode": "910f7605faf525d162d7d2c74fe0df0b388eb7699cf71f3983cdfb038b1111ba",
-    "../Wandplatte.stl": "979f45f468bc3d5570c321e441ef88f0b966c869eca35ac27e9df4afc48d4ede",
-    "../Traeger.stl": "1c511ca94ed681a922c267a074b02264308678312fe5bcc6225f201830724864"
-  },
-  "settings": {
-    "filament_colour": [
-      "#101010",
-      "#FFFFFF"
+    "error_string": "Success.",
+    "layer_height": 0.20000000298023224,
+    "peak_rss_mb": 304.78125,
+    "plate_index": 0,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bottom surface": 116.50650787353516,
+                "Bridge": 92.52519989013672,
+                "Custom": 402.0514221191406,
+                "Flush": 26.0,
+                "Gap infill": 372.6209716796875,
+                "Inner wall": 1449.975341796875,
+                "Internal solid infill": 270.8668212890625,
+                "Outer wall": 1329.92724609375,
+                "Overhang wall": 20.324092864990234,
+                "Sparse infill": 90.4675064086914,
+                "Top surface": 115.58060455322266,
+                "Travel": 569.4044189453125,
+                "Undefined": 563.3484497070313
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFG00",
+                    "id": 1,
+                    "main_used_g": 34.128273010253906,
+                    "total_used_g": 34.128273010253906
+                }
+            ],
+            "id": 1,
+            "layer_filament_change": 0,
+            "main_predication": 4402.18994140625,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 66.80000305175781,
+                        "height": 38.20000076293945,
+                        "width": 99.30000305175781,
+                        "x": 78.3499984741211,
+                        "y": 122.22499084472656,
+                        "z": 1.8530275980310762e-08
+                    },
+                    "id": 5,
+                    "name": "Traeger.stl",
+                    "triangle_count": 14172
+                },
+                {
+                    "bbox": {
+                        "depth": 53.249996185302734,
+                        "height": 24.799999237060547,
+                        "width": 70.0,
+                        "x": 92.99999237060547,
+                        "y": 66.97501373291016,
+                        "z": -1.8530274203953923e-08
+                    },
+                    "id": 9,
+                    "name": "Wandplatte.stl",
+                    "triangle_count": 12860
+                }
+            ],
+            "times": {
+                "conflict_check_time": 14,
+                "detect_overhangs_time": 4,
+                "export_gcode_time": 525,
+                "flush_plan_time": 0,
+                "generate_support_material_time": 36,
+                "infill_generate_time": 39,
+                "infill_time": 108,
+                "ironing_time": 0,
+                "make_perimeters_time": 185,
+                "multifilament_segment_2d_time": 0,
+                "other_slice_time": 3,
+                "prepare_infill_time": 69,
+                "region_split_time": 0,
+                "skirt_brim_time": 0,
+                "slice_layers_time": 43,
+                "sliced_time": 889,
+                "sliced_time_with_cache": 525,
+                "support_detect_time": 0,
+                "support_interface_time": 0,
+                "support_normal_generate_time": 0,
+                "support_toolpath_time": 0,
+                "support_tree_generate_time": 0,
+                "toolpath_time": 9,
+                "wall_time": 141,
+                "wipe_tower_time": 3
+            },
+            "total_predication": 4850.185546875,
+            "triangle_count": 27032,
+            "warning_message": ""
+        }
     ],
-    "filament_type": [
-      "PETG",
-      "PETG"
+    "sparse_infill_density": 15.0,
+    "times": {
+        "export_3mf_time": 0,
+        "export_slicedata_time": 0,
+        "export_time": 0,
+        "import_time": 35,
+        "load_slicedata_time": 0,
+        "prepare_time": 38
+    },
+    "upward_compatible_machine": [
+        "Bambu Lab A1 0.4 nozzle",
+        "Bambu Lab H2S 0.4 nozzle",
+        "Bambu Lab H2D 0.4 nozzle",
+        "Bambu Lab H2D Pro 0.4 nozzle",
+        "Bambu Lab H2C 0.4 nozzle",
+        "Bambu Lab X2D 0.4 nozzle",
+        "Bambu Lab A2L 0.4 nozzle",
+        "Bambu Lab H3C 0.4 nozzle",
+        "Bambu Lab P3C 0.4 nozzle"
     ],
-    "curr_bed_type": "Textured PEI Plate",
-    "print_sequence": "by object",
-    "filament_settings_id": [
-      "Bambu PETG Basic @BBL P2S 0.4 nozzle",
-      "Bambu PETG Basic @BBL P2S 0.4 nozzle"
-    ],
-    "layer_height": "0.2",
-    "wall_loops": "4",
-    "enable_support": "0",
-    "brim_type": "no_brim",
-    "flush_volumes_matrix": [
-      "0",
-      "800",
-      "350",
-      "0"
-    ]
-  },
-  "slicer_warnings": "",
-  "log_note": "T65535 in original P2S end G-code confirmed. Preview parser reports invalid T command."
+    "wall_loops": 4
 }

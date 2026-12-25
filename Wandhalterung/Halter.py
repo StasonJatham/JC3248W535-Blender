@@ -100,7 +100,7 @@ def carrier():
     b=b.cut(thin)
     def rail(length,tip,z,side):
         q=yz(-length/2,length/2,[(47.95,z-3),(47.65,z-3),(tip,z-1.1),
-            (tip,z),(tip+.60,z),(47.65,z+47.65-tip-.60),(47.95,z+47.65-tip-.60)])
+            (tip,z),(tip+.90,z),(47.65,z+47.65-tip-.90),(47.95,z+47.65-tip-.90)])
         q.rotate(V(),V(0,0,1),-90*side)
         return q
     global sprung, fixed, free_shell
@@ -119,6 +119,8 @@ b=carrier()
 d=P.read('Display.step')
 d.translate(V(0,0,glass-5))
 check(a,b,d)
+for dx in (-.29,.29):
+    trial=d.copy();trial.translate(V(dx,0,0));assert trial.common(b).Volume<.001
 # Check retention on axial removal, and the tilt path with the spring manually released.
 for fastener in (fixed,sprung):
     shifted=d.copy()
@@ -152,7 +154,9 @@ def export(name,obj,flip=False):
     print(name,obj.BoundBox)
 export('Wandplatte',a)
 export('Traeger',b,True)
-P.makeCompound([a,b,d]).exportStep('Montage.step')
+assembly=P.makeCompound([a,b,d])
+assembly.rotate(V(),V(0,0,1),180)
+assembly.exportStep('Montage.step')
 # Optional print of one complete pair of catches. Use the same bed faces as the full parts.
 Path('Probe').mkdir(exist_ok=True)
 export('Probe/Feder',a.common(rect(-20,29,60,15,-1,12)))

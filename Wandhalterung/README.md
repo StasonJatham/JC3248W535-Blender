@@ -1,8 +1,8 @@
-# Wandhalterung V3 · JC3248W535
+# Wandhalterung V3.1 · JC3248W535
 
-Die schwarze Wandplatte wird mit zwei Schrauben befestigt. Der weiße Träger rastet oben und unten ein. Eine feste Leiste und eine seitliche Feder halten das Display auch beim Abnehmen im Träger. Das USB-C-Kabel läuft durch die Wand hinter dem Anschluss.
+Die weiße Wandplatte wird mit zwei Schrauben befestigt. Der weiße Träger rastet oben und unten ein. Eine feste Leiste und eine seitliche Feder halten das Display auch beim Abnehmen im Träger. Das USB-C-Kabel läuft durch die Wand hinter dem Anschluss. Die Türzarge liegt von vorne gesehen links, die USB-C-Buchse rechts.
 
-**[Gemeinsames Bambu-Studio-Projekt herunterladen](https://raw.githubusercontent.com/StasonJatham/JC3248W535-Blender/main/Wandhalterung/P2S/Wandhalter-V3.3mf)** · [Montageanleitung](Montage.md) · [A4-Schablone](Schablone.pdf) · [English overview](../README.md#wall-mount-v3)
+**[Bambu Studio · 3MF](https://github.com/StasonJatham/JC3248W535-Blender/releases/download/v3.1.0/Wandhalter-V3.1.3mf)** · [Komplettpaket als ZIP](https://github.com/StasonJatham/JC3248W535-Blender/releases/download/v3.1.0/Wandhalterung-V3.1.zip) · [Montageanleitung](Montage.md) · [A4-Schablone](Schablone.pdf) · [V3 in Schwarz und Weiß](https://github.com/StasonJatham/JC3248W535-Blender/releases/tag/v3.0.0)
 
 ![Weißer Displayträger an der Wand mit Aussparung für die vorstehende Türzarge](Montiert.png)
 
@@ -12,7 +12,7 @@ Die schwarze Wandplatte wird mit zwei Schrauben befestigt. Der weiße Träger ra
 
 | Vorhaben | Dateien |
 |---|---|
-| Beide Teile auf einer Platte drucken | [P2S-Projekt mit Schwarz und Weiß](P2S/Wandhalter-V3.3mf) |
+| Beide Teile auf einer Platte drucken | [P2S-Projekt mit weißem PETG](P2S/Wandhalter-V3.1.3mf) |
 | Nur den neuen Träger drucken | [3MF](Traeger/Traeger_p2s_petg.3mf) · [STL](Traeger.stl) · [STEP](Traeger.step) |
 | Nur die Wandplatte drucken | [3MF](Wandplatte/Wandplatte_p2s_petg.3mf) · [STL](Wandplatte.stl) · [STEP](Wandplatte.step) |
 | Die Verriegelung zwischen Wand und Träger ausprobieren | [Feder](Probe/Feder/Feder_p2s_petg.3mf) · [Raste](Probe/Raste/Raste_p2s_petg.3mf) · [STL und STEP](Probe/) |
@@ -22,18 +22,20 @@ Die beiden Probestücke sind optional. Sie testen die Wandverriegelung. Für die
 
 ## Drucken
 
-Öffne die 3MF in Bambu Studio als Projekt. Ordne im gemeinsamen Auftrag **Filament 1 Schwarz** und **Filament 2 Weiß** den passenden AMS-Fächern zu. Bei den Einzelprojekten die Farbe selbst wählen. Die STL-Dateien liegen bereits in Druckrichtung, die Sichtfläche des Trägers liegt auf dem Bett.
+Öffne die 3MF in Bambu Studio als Projekt. Wähle weißes PETG für Filament 1, prüfe Drucker und Platte und slice neu. Die Sichtfläche des Trägers liegt auf dem Bett. Entferne beide dünnen Hilfsstege vor dem Einsetzen des Displays.
 
 | Einstellung | Gemeinsames Projekt |
 |---|---|
 | Drucker und Material | Bambu Lab P2S · 0,4-mm-Düse · Bambu PETG Basic · Textured PEI |
 | Schichten | 0,20 mm · 4 Wände · 15 % Füllung |
-| Reihenfolge | Nach Objekt, zuerst die niedrigere Wandplatte, dann der Träger |
-| Abstand und Farbwechsel | 82,6 mm zwischen den Teilen · ein Wechsel |
+| Reihenfolge | Beide Teile gemeinsam, Schicht für Schicht |
+| Material | Eine Rolle Weiß, kein Wechsel |
 | Stützen | Keine automatischen Stützen, kein Brim. Zwei eingebaute Hilfsstege nach dem Druck entfernen. |
-| Schätzung | 1 h 37 min 33 s · 12,61 g Schwarz und 22,53 g Weiß |
+| Schätzung | 1 h 20 min 50 s · 34,13 g |
 
-Die Unterordner `sliced/` enthalten den G-Code der geprüften P2S-Konfiguration. Für einen eigenen Druck die 3MF öffnen, Drucker, Düse, Druckplatte und Filament prüfen und neu slicen. Bei verändertem Aufbau die Freiräume für den Druck nach Objekt erneut prüfen. [Schichtansicht](P2S/Schichten.png) · [Prüfbericht](P2S/Pruefung.json)
+![Beide Teile auf der gemeinsamen Druckplatte](P2S/Druckplatte.png)
+
+[Ergebnis des Slicers](P2S/Pruefung.json) · [Prüfung und Grenzen](Montage.md#druck-und-prüfung). Die 3MF-Projekte enthalten die Einstellungen. Generierter G-Code ist ab V3.1 nicht mehr im Download enthalten.
 
 ## Einbau und Mechanik
 
@@ -47,7 +49,7 @@ Die [Montageanleitung](Montage.md) beschreibt den Einsatz der Schablone, die Wan
 
 ## Modell anpassen
 
-Für Änderungen in einer Kopie arbeiten. Die Skripte überschreiben generierte Dateien. Im Ordner `Wandhalterung` zuerst `Halter.py` mit einem Python-Interpreter ausführen, der FreeCAD, Part und MeshPart laden kann. Das Skript liest [Display.step](Display.step), prüft die Geometrie und schreibt STEP und STL. Die 3MF-Projekte und der G-Code müssen nach Geometrieänderungen neu erstellt werden.
+Für Änderungen in einer Kopie arbeiten. Die Skripte überschreiben generierte Dateien. Im Ordner `Wandhalterung` zuerst `Halter.py` mit einem Python-Interpreter ausführen, der FreeCAD, Part und MeshPart laden kann. Das Skript liest [Display.step](Display.step), prüft die Geometrie und schreibt STEP und STL. Die 3MF-Projekte müssen nach Geometrieänderungen neu erstellt werden.
 
 Die Blender-Szene und die Einzelansichten lassen sich anschließend mit folgendem Befehl erzeugen.
 
@@ -55,4 +57,4 @@ Die Blender-Szene und die Einzelansichten lassen sich anschließend mit folgende
 blender -b ../models/JC3248W535.blend --python-exit-code 1 -P Vorschau.py
 ```
 
-Die bebilderte Anleitung ist separat erstellt. Die [Quellen und die Lizenz](../README.md#source-and-licence) des Displaymodells gelten auch für die hier verwendete Referenz.
+Die bebilderte Anleitung ist separat erstellt. Die [Quellen und die Lizenz](https://github.com/StasonJatham/JC3248W535-Blender#source-and-licence) des Displaymodells gelten auch für die hier verwendete Referenz.

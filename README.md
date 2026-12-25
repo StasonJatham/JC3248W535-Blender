@@ -2,7 +2,7 @@
 
 An editable Blender model of the black, enclosed GUITION / diymore display. Use it to plan a panel cutout, check where cables need space or show the display in a product rendering.
 
-**[Download the project ZIP](https://github.com/StasonJatham/JC3248W535-Blender/archive/refs/heads/main.zip)** · [Wall mount V3](Wandhalterung/) · [Dimensions and accuracy](Dimensions.md) · [Deutsch](#deutsch)
+**[Download the project ZIP](https://github.com/StasonJatham/JC3248W535-Blender/archive/refs/heads/main.zip)** · [Wall mount V3.1](Wandhalterung/) · [Dimensions and accuracy](Dimensions.md) · [Deutsch](#deutsch)
 
 ![Rear view rendered in Blender with the USB-C socket, connectors, buttons and four corner bosses](images/Rueckseite.png)
 
@@ -18,17 +18,17 @@ An editable Blender model of the black, enclosed GUITION / diymore display. Use 
 
 The dimensions come from a community STEP model. Connector locations, switch openings, internal parts and flush screw heads are reconstructed. Measure your own revision before machining a panel or printing a tight enclosure.
 
-## Wall mount V3
+## Wall mount V3.1
 
 The [two-piece wall mount](Wandhalterung/) holds the display beside a projecting door frame. Two screws secure the wall plate. Squeeze the top and bottom tabs to remove the carrier. A separate side clip retains the display.
 
-[Download the two-colour P2S project](https://raw.githubusercontent.com/StasonJatham/JC3248W535-Blender/main/Wandhalterung/P2S/Wandhalter-V3.3mf) · [STL, STEP and Blender files](Wandhalterung/#welche-datei-brauche-ich) · [Illustrated assembly guide](Wandhalterung/Anleitung.png) · [1:1 template](Wandhalterung/Schablone.pdf)
+[White PETG · P2S project](https://github.com/StasonJatham/JC3248W535-Blender/releases/download/v3.1.0/Wandhalter-V3.1.3mf) · [Complete mount ZIP](https://github.com/StasonJatham/JC3248W535-Blender/releases/download/v3.1.0/Wandhalterung-V3.1.zip) · [Assembly guide](Wandhalterung/Montage.md) · [1:1 template](Wandhalterung/Schablone.pdf)
 
 | Installed beside the door frame | Carrier, display and wall plate |
 |---|---|
 | ![White carrier overlapping the wooden door frame](Wandhalterung/Montiert.png) | ![Exploded view of the three components](Wandhalterung/Explosionsansicht.png) |
 
-The PETG project prints the black wall plate first and the white carrier second. Remove the two thin webs marked in orange in the guide before inserting the display. The geometry and slicer output have been checked digitally. Physical fit and retention still need testing.
+Both parts print together from one spool of white PETG (34.13 g, about 81 minutes). The template assumes a door frame on the left. Rotate the screen and touch mapping by 180° relative to V3 if needed. Remove the two thin webs marked in orange in the guide before inserting the display. The geometry and slicer output have been checked digitally. Physical fit and retention still need testing.
 
 ## Application ideas
 
@@ -54,7 +54,7 @@ These are AI-generated illustrations. The printable wall mount is shown in the r
 
 [Projekt als ZIP herunterladen](https://github.com/StasonJatham/JC3248W535-Blender/archive/refs/heads/main.zip), entpacken und **models/JC3248W535.blend** in Blender öffnen. Über das Augensymbol im Outliner lassen sich Deckel, Schrauben und Anschlüsse getrennt ausblenden. Für einzelne Teile beim STL-Export **Nur Auswahl** aktivieren. Bei einem Slicer mit Millimetern den Maßstab auf **1** setzen und die Umrechnung über die Szeneneinheit ausschalten.
 
-Die STEP-Datei enthält die vereinfachte Gehäuseform. Blender und GLB enthalten zusätzlich die rekonstruierten Details. Die Bilder an der Wand neben der Tür und am Monitor zeigen mögliche Anwendungen. Die [Wandhalterung V3](Wandhalterung/) ist mit [Montageanleitung](Wandhalterung/Montage.md) und [Bohrschablone](Wandhalterung/Schablone.pdf) enthalten. Monitorclip und Software sind nicht enthalten. Vor einer passgenauen Fertigung die [Maße](Dimensions.md) am eigenen Gerät prüfen.
+Die STEP-Datei enthält die vereinfachte Gehäuseform. Blender und GLB enthalten zusätzlich die rekonstruierten Details. Die Bilder an der Wand neben der Tür und am Monitor zeigen mögliche Anwendungen. Die [Wandhalterung V3.1](Wandhalterung/) für eine links liegende Zarge ([weiße 3MF](https://github.com/StasonJatham/JC3248W535-Blender/releases/download/v3.1.0/Wandhalter-V3.1.3mf) · [ZIP](https://github.com/StasonJatham/JC3248W535-Blender/releases/download/v3.1.0/Wandhalterung-V3.1.zip)) ist mit [Montageanleitung](Wandhalterung/Montage.md) und [Bohrschablone](Wandhalterung/Schablone.pdf) enthalten. Monitorclip und Software sind nicht enthalten. Vor einer passgenauen Fertigung die [Maße](Dimensions.md) am eigenen Gerät prüfen.
 
 ## Rebuild from source
 

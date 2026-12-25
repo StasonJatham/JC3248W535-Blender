@@ -5,9 +5,9 @@
 <text x="17" y="34" font-size="8" font-weight="bold">Schablone für die Türzarge</text>
 <g font-size="3.9">
 <text x="17" y="44">Mit 100 % drucken. „An Seite anpassen“ ausschalten.</text>
-<text x="17" y="51">Bei Zarge links das Blatt um 180° drehen. Die bedruckte Seite zeigt zum Raum.</text>
+<text x="17" y="51">Zarge links. Bedruckte Seite zum Raum, Schrift aufrecht. Nicht drehen.</text>
 </g>
-<g transform="translate(105 112)" stroke-width=".34" fill="none">
+<g transform="translate(105 112) rotate(180)" stroke-width=".34" fill="none">
 <rect x="-49.65" y="-33.4" width="99.3" height="66.8" rx="6.4" stroke="#1b2631" stroke-dasharray="2 1"/>
 <rect x="-47.2" y="-31" width="53.25" height="62" rx="3.8" stroke="#187579"/>
 <rect x="-43.95" y="-17.3" width="19" height="25" rx="3" stroke="#187579"/>
@@ -19,13 +19,13 @@
 <path d="M-13.175 -15h8M-9.175 -19v8M-13.175 15h8M-9.175 11v8"/></g>
 <path d="M-6 -15H-2V15H-6M-2 -15h-4" stroke="#566979"/>
 <g font-size="3.2" fill="#152839" text-anchor="middle" stroke="none">
-<text x="-34.45" y="12.5" fill="#187579">Kabelloch</text>
-<text x="-9.175" y="-21">1</text><text x="-9.175" y="23">2</text>
-<text transform="translate(1 0)rotate(-90)">30 mm</text>
-<text x="28" y="-6" fill="#b53f18">Platz für die Zarge</text>
-<text x="28" y="1">22 mm tief</text>
-<text x="28" y="10">Vor dem Anhalten</text>
-<text x="28" y="15">hier wegschneiden</text>
+<text transform="rotate(180 -34.45 16)" x="-34.45" y="16" fill="#187579">Kabelloch</text>
+<text transform="rotate(180 -9.175 -24)" x="-9.175" y="-24">2</text><text transform="rotate(180 -9.175 25)" x="-9.175" y="25">1</text>
+<text transform="translate(1 0)rotate(90)">30 mm</text>
+<text transform="rotate(180 28 -6)" x="28" y="-6" fill="#b53f18">Platz für die Zarge</text>
+<text transform="rotate(180 28 1)" x="28" y="1">22 mm tief</text>
+<text transform="rotate(180 28 10)" x="28" y="10">Vor dem Anhalten</text>
+<text transform="rotate(180 28 15)" x="28" y="15">hier wegschneiden</text>
 </g>
 <path d="M28 20H7l3 -1.5M7 20l3 1.5" stroke="#b53f18"/>
 </g>
@@ -42,5 +42,5 @@
 </g>
 <path d="M17 267H67M17 264v6M67 264v6" stroke="#152839" stroke-width=".4"/>
 <text x="42" y="276" text-anchor="middle" font-size="4">50 mm</text>
-<text x="193" y="268" text-anchor="end" font-size="3.6">Entwurf 02   /   vor Montage am Gerät prüfen</text>
+<text x="193" y="268" text-anchor="end" font-size="3.6">Links   /   vor Montage am Gerät prüfen</text>
 </g></svg>

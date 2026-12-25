@@ -16,8 +16,8 @@ def mat(name,c):
  if not a.use_nodes:a.use_nodes=True
  a.node_tree.nodes.get('Principled BSDF').inputs['Base Color'].default_value=(*c,1)
  return a
-abs=mat('Graphit',(.82,.83,.85))
-wp=mat('PETG • Petrol',(.016,.017,.021))
+abs=mat('PETG Weiß',(.89,.89,.89))
+wp=abs
 ivory=mat('Kalkweiß',(.79,.74,.66))
 oak=mat('Zarge • Eiche',(.53,.32,.16))
 line=mat('Dunkelgrau',(.018,.021,.028))
@@ -124,17 +124,22 @@ view('Sicherung',(-15,30,-100),(44,0,29),52)
 a.hide_render=False
 env.hide_render=False
 s.render.film_transparent=False
-view('Montiert',(110,65,194),(0,0,17),159)
+for o in s.objects:
+ if o.type=='MESH' and not o.parent:o.matrix_world=Matrix.Rotation(math.pi,4,'Z') @ o.matrix_world
+b.context.view_layer.update()
+s.cycles.samples=24
+view('Montiert',(-94,65,194),(0,0,17),164)
+s.cycles.samples=10
 view('Profil',(180,295,75),(0,0,14),144)
 c.hide_render=True
 for o in disp:o.hide_render=True
-view('Platte',(15,28,185),(-20,0,8),122)
+view('Platte',(15,28,185),(20,0,8),122)
 env.hide_render=True
 s.render.film_transparent=True
 c.hide_render=False
 for o in disp:o.hide_render=False;o.location.z+=45
 c.location.z+=96
-view('Explosionsansicht',(210,100,227),(0,0,65),252)
+view('Explosionsansicht',(-210,100,227),(0,0,65),252)
 for o in disp:o.hide_render=True
 a.hide_render=True
 view('Innenseite',(-95,78,-50),(0,0,116),157)
