@@ -1,0 +1,42 @@
+{
+  "slicer": "Bambu Studio 02.09.02.65",
+  "printer": "P2S 0.4 mm",
+  "stage": "reviewed, no physical print",
+  "clearance_mm": 82.6,
+  "total_time": "1:37:33",
+  "plates": 1,
+  "sha256": {
+    "Wandhalter-V3.3mf": "9421f51c101686208321638510f8a8e0fcbe4a0e6931771379e2ef817c64ff2b",
+    "sliced/plate_1.gcode": "910f7605faf525d162d7d2c74fe0df0b388eb7699cf71f3983cdfb038b1111ba",
+    "../Wandplatte.stl": "979f45f468bc3d5570c321e441ef88f0b966c869eca35ac27e9df4afc48d4ede",
+    "../Traeger.stl": "1c511ca94ed681a922c267a074b02264308678312fe5bcc6225f201830724864"
+  },
+  "settings": {
+    "filament_colour": [
+      "#101010",
+      "#FFFFFF"
+    ],
+    "filament_type": [
+      "PETG",
+      "PETG"
+    ],
+    "curr_bed_type": "Textured PEI Plate",
+    "print_sequence": "by object",
+    "filament_settings_id": [
+      "Bambu PETG Basic @BBL P2S 0.4 nozzle",
+      "Bambu PETG Basic @BBL P2S 0.4 nozzle"
+    ],
+    "layer_height": "0.2",
+    "wall_loops": "4",
+    "enable_support": "0",
+    "brim_type": "no_brim",
+    "flush_volumes_matrix": [
+      "0",
+      "800",
+      "350",
+      "0"
+    ]
+  },
+  "slicer_warnings": "",
+  "log_note": "T65535 in original P2S end G-code confirmed. Preview parser reports invalid T command."
+}

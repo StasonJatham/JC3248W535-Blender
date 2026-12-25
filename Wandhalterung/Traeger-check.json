@@ -1,0 +1,14 @@
+{
+  "bounds_mm": [
+    99.3,
+    66.8,
+    38.2
+  ],
+  "degenerate_triangles": 0,
+  "failures": [],
+  "manifold": true,
+  "nonmanifold_or_boundary_edges": 0,
+  "orca_info_exit": 0,
+  "triangles": 14172,
+  "volume_mm3": 18638.356
+}

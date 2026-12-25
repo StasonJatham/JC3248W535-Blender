@@ -1,0 +1,32 @@
+{
+  "created_at": "2026-12-25T10:27:04.083387+00:00",
+  "failures": [],
+  "gcode": "sliced/plate_1.gcode",
+  "material": "petg",
+  "metrics": {
+    "estimated_total_time": "52m 33s",
+    "filament_cm3": "17.330",
+    "filament_g": "21.66",
+    "filament_mm": "7205.00",
+    "filament_settings_id": "\"Bambu PETG Basic @BBL P2S 0.4 nozzle\"",
+    "layer_height": "0.2",
+    "print_settings_id": "0.20mm Standard @BBL P2S",
+    "printer_model": "Bambu Lab P2S",
+    "wall_loops": "4"
+  },
+  "profiles": {
+    "filament": "Bambu PETG Basic @BBL P2S 0.4 nozzle",
+    "machine": "Bambu Lab P2S 0.4 nozzle",
+    "process": "0.20mm Standard @BBL P2S"
+  },
+  "project_3mf": "Traeger_p2s_petg.3mf",
+  "release_status": "draft",
+  "slicer": "Bambu Studio 02.09.02.65",
+  "slicer_engine": "bambu",
+  "slicer_export_exit": 0,
+  "slicer_export_log": null,
+  "slicer_info": "[Traeger_p2s_petg.3mf]\nsize_x = 99.300003\nsize_y = 66.800003\nsize_z = 38.200001\nmin_x = -49.650002\nmin_y = -33.400002\nmin_z = -19.100000\nmax_x = 49.650002\nmax_y = 33.400002\nmax_z = 19.100000\nnumber_of_facets = 14172\nmanifold = yes\nnumber_of_parts =  1\nvolume = 18638.332031",
+  "slicer_warnings": [],
+  "source_model": "../Traeger.stl",
+  "source_model_sha256": "1c511ca94ed681a922c267a074b02264308678312fe5bcc6225f201830724864"
+}

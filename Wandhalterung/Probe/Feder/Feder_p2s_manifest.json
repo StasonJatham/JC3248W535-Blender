@@ -1,0 +1,46 @@
+{
+  "created_at": "2026-12-25T10:16:19.677249+00:00",
+  "failures": [],
+  "gcode": "sliced/plate_1.gcode",
+  "material": "petg",
+  "metrics": {
+    "estimated_total_time": "16m 30s",
+    "filament_cm3": "1.677",
+    "filament_g": "2.10",
+    "filament_mm": "697.38",
+    "filament_settings_id": "\"Bambu PETG Basic @BBL P2S 0.4 nozzle\"",
+    "layer_height": "0.2",
+    "print_settings_id": "0.20mm Standard @BBL P2S",
+    "printer_model": "Bambu Lab P2S",
+    "wall_loops": "4"
+  },
+  "profiles": {
+    "filament": "Bambu PETG Basic @BBL P2S 0.4 nozzle",
+    "machine": "Bambu Lab P2S 0.4 nozzle",
+    "process": "0.20mm Standard @BBL P2S"
+  },
+  "project_3mf": "Feder_p2s_petg.3mf",
+  "release_status": "draft",
+  "slicer": "Bambu Studio 02.09.02.65",
+  "slicer_engine": "bambu",
+  "slicer_export_exit": 0,
+  "slicer_export_log": null,
+  "slicer_info": "[Feder_p2s_petg.3mf]\nsize_x = 53.250000\nsize_y = 13.500000\nsize_z = 7.600000\nmin_x = -26.625000\nmin_y = -6.750000\nmin_z = -3.800000\nmax_x = 26.625000\nmax_y = 6.750000\nmax_z = 3.800000\nnumber_of_facets = 1770\nmanifold = yes\nnumber_of_parts =  1\nvolume = 1990.208740",
+  "slicer_warnings": [],
+  "source_model": "../Feder.stl",
+  "source_model_sha256": "7e4f9bfd55c1384fa78e43984c942355ed055566b6cd86b20b66a99e8c612f31",
+  "version": "Bambu Studio 02.09.02.65",
+  "settings": {
+    "nozzle_diameter": [
+      "0.4"
+    ],
+    "filament_type": [
+      "PETG"
+    ],
+    "curr_bed_type": "Textured PEI Plate",
+    "enable_support": "0",
+    "brim_type": "no_brim",
+    "sparse_infill_density": "15%",
+    "wall_loops": "4"
+  }
+}

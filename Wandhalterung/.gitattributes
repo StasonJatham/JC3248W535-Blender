@@ -1,0 +1,3 @@
+*.gcode binary linguist-generated=true
+*.step -text -diff linguist-generated=true
+*.stl binary
